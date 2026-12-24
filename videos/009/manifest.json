@@ -1,0 +1,219 @@
+{
+  "title": "The Lantern Boat",
+  "id": "009",
+  "media": [
+    {
+      "name": "Jagoncito-The-Lantern-Boat.mp4",
+      "bytes": 125093982,
+      "sha256": "6734948f81f81e5d15fe88c4a75d02246f7707f39da4b0b5e0a18e1f0ed6b487",
+      "key": "video",
+      "parts": [
+        {
+          "name": "lantern.mp4.001",
+          "bytes": 7500000,
+          "sha256": "fba45deb15a7e69755721ccdfe09db0ec5a042973b375b0516d2f22a8b54852e"
+        },
+        {
+          "name": "lantern.mp4.002",
+          "bytes": 7500000,
+          "sha256": "720959a089f45b790ff39d5b9fe36939d0d9c5614f456596bd737e591ffb62b0"
+        },
+        {
+          "name": "lantern.mp4.003",
+          "bytes": 7500000,
+          "sha256": "64835a7dc7c54d8d7b7560a026af67c23482a39f1e4a082a016b1d9959060746"
+        },
+        {
+          "name": "lantern.mp4.004",
+          "bytes": 7500000,
+          "sha256": "069f41aa7aee4450f636daba6f717d180bf79f26b0e087d3b146677508dd4094"
+        },
+        {
+          "name": "lantern.mp4.005",
+          "bytes": 7500000,
+          "sha256": "0c317c3e2d85b713eabc12af86e1f78c60723ad7f9ca2ce0bbe1d81ebea64942"
+        },
+        {
+          "name": "lantern.mp4.006",
+          "bytes": 7500000,
+          "sha256": "21bf3b21a13e0048904a40e24e1f29f68f611dc36d1fdb7c5b9264f294df6992"
+        },
+        {
+          "name": "lantern.mp4.007",
+          "bytes": 7500000,
+          "sha256": "6f7a0de006868c18e5274394b4c96c60dcfadf9c617595b6cfa2802f3f41b560"
+        },
+        {
+          "name": "lantern.mp4.008",
+          "bytes": 7500000,
+          "sha256": "4fbaa46d1e1b1072f6a492b49aab7bf8cfb13211b508dbdc0d0d26eb661983ba"
+        },
+        {
+          "name": "lantern.mp4.009",
+          "bytes": 7500000,
+          "sha256": "d435685464f572f6865dca9da63bf55d3b9712d45699057c720d2b820552e087"
+        },
+        {
+          "name": "lantern.mp4.010",
+          "bytes": 7500000,
+          "sha256": "d41c381904e6e3cb2267b53615fd5e378a0ba0efc8a67c8da61ec58cf6e67a63"
+        },
+        {
+          "name": "lantern.mp4.011",
+          "bytes": 7500000,
+          "sha256": "ba7acdb854f5f7e3d0d1c7e56ed890fac993fbb2b8689616dc45ff29b2cff92e"
+        },
+        {
+          "name": "lantern.mp4.012",
+          "bytes": 7500000,
+          "sha256": "513efbe97302d28229c4a372323ca21d05a30a470e922df978d75c3b8efa8015"
+        },
+        {
+          "name": "lantern.mp4.013",
+          "bytes": 7500000,
+          "sha256": "263eb5a839fd4d917cb4cc39f37062c95953119e094f997b0ca811e5d7934b71"
+        },
+        {
+          "name": "lantern.mp4.014",
+          "bytes": 7500000,
+          "sha256": "61755c569f83255adbfc2ed922b23e9c8e31a66c40015847021a0d1fdfb87560"
+        },
+        {
+          "name": "lantern.mp4.015",
+          "bytes": 7500000,
+          "sha256": "ea79f5017fc8f49ba874569a686a958ad19fba195ec03e0e62ae7048bfe29f92"
+        },
+        {
+          "name": "lantern.mp4.016",
+          "bytes": 7500000,
+          "sha256": "f7aa013f1f2b03ed5164f24db2c0be7b2359604a49c5d2a4cf7e0bb2265bbae4"
+        },
+        {
+          "name": "lantern.mp4.017",
+          "bytes": 5093982,
+          "sha256": "9d6d26b606958924a941497507b4f85e6ab8fd1371f5aea4dcbe1ac25ba5a2d2"
+        }
+      ]
+    },
+    {
+      "name": "Jagoncito-Lantern-Short.mp4",
+      "bytes": 14521823,
+      "sha256": "4c8092ebcae1526de14bce18c80b37664d80eb003a8f44e6f690c74a02cf4a57",
+      "key": "short",
+      "parts": [
+        {
+          "name": "short.mp4.001",
+          "bytes": 4900000,
+          "sha256": "1c73506ddb04ae3b84ca78b63aa0c54a346cf3f257bb1d5b33fa5ea7015533c2"
+        },
+        {
+          "name": "short.mp4.002",
+          "bytes": 4900000,
+          "sha256": "e25e3f19fd4432296f08feb0d8e06c9d66d45bc9599836b867260577ee1853f3"
+        },
+        {
+          "name": "short.mp4.003",
+          "bytes": 4721823,
+          "sha256": "6ec965ab615e938c7928be9fe9658f7e08a62e96d6844293cebef67cd953363f"
+        }
+      ]
+    },
+    {
+      "name": "Jagoncito-The-Lantern-Boat.wav",
+      "bytes": 115200044,
+      "sha256": "64d3359e3cad3ddc100d8cd4ea9d767c15f65a70dc1f8c533caaadcef6fafd5e",
+      "key": "audio",
+      "parts": [
+        {
+          "name": "piano.wav.gz.001",
+          "bytes": 7500000,
+          "sha256": "c0250dcf89a76aea39f33b93844be9685ce99466424e662c04aaef878b14b249"
+        },
+        {
+          "name": "piano.wav.gz.002",
+          "bytes": 7500000,
+          "sha256": "b03f666078b64c7c8012ba7d41759027de563930b51b2b17db660826eef29208"
+        },
+        {
+          "name": "piano.wav.gz.003",
+          "bytes": 7500000,
+          "sha256": "430afcbcdc2aeedf2592448992642c6eabcc4ea309f2570d4f53b22c5b5a0092"
+        },
+        {
+          "name": "piano.wav.gz.004",
+          "bytes": 7500000,
+          "sha256": "5bd51c72695e6fe473ec65b749b9f43e6b84449984ab9ecafe469fdd59d06728"
+        },
+        {
+          "name": "piano.wav.gz.005",
+          "bytes": 7500000,
+          "sha256": "16e6f33cf53762130f329ad79a145709ecd50ae8a00ef9be798269651da2c99f"
+        },
+        {
+          "name": "piano.wav.gz.006",
+          "bytes": 7500000,
+          "sha256": "26df21b4a1bd9cb91921fc309bfc8ec8dcabc0e5b43185c2ee3516c47d8c89ef"
+        },
+        {
+          "name": "piano.wav.gz.007",
+          "bytes": 7500000,
+          "sha256": "0cde106d5a023c1c6cb85331ee965341207f4582d0a40c9b294ed5a60a53ec84"
+        },
+        {
+          "name": "piano.wav.gz.008",
+          "bytes": 7500000,
+          "sha256": "6440db0348dd544df080437bdd993789a017dbdf2ae87e960db32c8f969b7a3c"
+        },
+        {
+          "name": "piano.wav.gz.009",
+          "bytes": 7500000,
+          "sha256": "4da53e1416ed76b7247a816753d0fb172057d6e6f6a731d56b8585546773c48c"
+        },
+        {
+          "name": "piano.wav.gz.010",
+          "bytes": 7500000,
+          "sha256": "f0c4ba13780f5645d0ca7af462fed61af00f05c96acfe52a34493e1eec858cf4"
+        },
+        {
+          "name": "piano.wav.gz.011",
+          "bytes": 7500000,
+          "sha256": "361e00ace2b53235ce1936d9dc6bfc399cced73a96fef024a19c69eb4a5698ba"
+        },
+        {
+          "name": "piano.wav.gz.012",
+          "bytes": 7500000,
+          "sha256": "52c21cb30ceeb894031c18fe4711f593b2dde1f6644e3fa90bf89a8456979fa3"
+        },
+        {
+          "name": "piano.wav.gz.013",
+          "bytes": 2361252,
+          "sha256": "8f374d3bbb8d24ffd901c2282f6f535356f9492a2692fe53fb703f6602df53e0"
+        }
+      ]
+    },
+    {
+      "name": "Winter-Piano.jpg",
+      "bytes": 866738,
+      "sha256": "516a0dd073e9f35ff5c5ee02c13d9052b76d3f0829881039901389a732ff1699",
+      "key": "thumb"
+    },
+    {
+      "name": "Jagoncito-Publicacion.txt",
+      "bytes": 2381,
+      "sha256": "0e58c33fddef27fea9dc3f973bcc65f84b0489d41f5efa1ae472deb9050ae56a",
+      "key": "text"
+    },
+    {
+      "name": "imagen.png",
+      "bytes": 2236467,
+      "sha256": "09bc8beee976d062f6f547db1002ebca009af98bdbacd43ddc735687795392c6",
+      "key": "art"
+    },
+    {
+      "name": "imagen-short.png",
+      "bytes": 2117158,
+      "sha256": "8e9e59e0a9489c83e09b434daea3edf8534590db14d06d35d6b279c5f1d3a56e",
+      "key": "vertical"
+    }
+  ]
+}
